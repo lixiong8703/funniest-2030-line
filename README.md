@@ -2,7 +2,7 @@
 
 [![make.fun competition](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1.svg)](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 [![rank](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/lixiong8703/funniest-2030-line/rank.svg)](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard)
-[![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/reward.svg)](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/lixiong8703/funniest-2030-line/reward.svg)](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 
 An entry for the [make.fun competition](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1):
 write one funny, realistic one-line prediction about the world in 2030, at most
